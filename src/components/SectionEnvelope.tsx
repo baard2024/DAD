@@ -24,15 +24,15 @@ export function SectionEnvelope({
 
       <div className="relative mx-auto max-w-[960px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 text-sm font-medium text-[#D6AF62]">فصل چهارم</p>
+          <p className="mb-3 text-sm font-medium text-[#D6AF62]">بخش چهارم</p>
           <h2
             id="letter-heading"
             className="text-balance text-3xl font-bold tracking-tight text-[#E9EEF7] sm:text-4xl"
           >
-            نامه‌ای از ته دل برای تو
+            نامه من برای تو
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#E9EEF7]/72">
-            پاکت را باز کن تا حرف‌هایی را که همیشه در دلم بوده بخوانی.
+            پاکت رو باز کن تا پیام کامل من رو بخوانی.
           </p>
         </div>
 
@@ -125,7 +125,7 @@ export function SectionEnvelope({
                       <span className="text-xl font-bold sm:text-2xl">پ</span>
                     </span>
                     <span className="text-center text-sm font-medium text-[#E9EEF7]/88 sm:text-base">
-                      تقدیم به عزیزترین پدر دنیا
+                      تقدیم به پدر عزیزم
                     </span>
                   </button>
                 )}
@@ -145,29 +145,34 @@ export function SectionEnvelope({
                         روز پدر مبارک
                       </span>
                       <span className="text-xs text-[#E9EEF7]/60">
-                        با تمام عشق و احترام
+                        از طرف پسرت
                       </span>
                     </div>
 
                     <div className="space-y-6 text-right text-base leading-[2] text-[#E9EEF7] sm:text-lg sm:leading-[2.1]">
                       <p className="text-xl font-bold text-[#F3DFA8] sm:text-2xl">
-                        بابای عزیزم،
+                        پدر عزیزم ❤️
                       </p>
 
                       <p className="text-[#E9EEF7]/92">
-                        شاید هیچ کلمه‌ای نتواند تمام احساسم را بیان کند. ممنونم برای تمام زحمت‌ها، مهربانی‌ها، حمایت‌ها و لحظه‌هایی که برای من وقت گذاشتی.
+                        ممنونم بابت تمام زحمت‌هایی که برای من کشیدی و تمام محبت‌هایی که همیشه به من داشتی.
                       </p>
 
                       <p className="text-[#E9EEF7]/92">
-                        امیدوارم همیشه سالم، خوشحال و موفق باشی.
+                        ممنون بابت کیس، اینترنت ۶۵۰ گیگابایتی و همین‌طور اشتراک Google AI Pro که با حمایتت تونستم ازشون استفاده کنم.
+                      </p>
+
+                      <p className="text-[#E9EEF7]/92">
+                        شاید نتونم با کلمات تمام قدردانی‌ام رو بیان کنم، اما واقعاً بابت همه‌چیز ازت ممنونم.
+                      </p>
+
+                      <p className="text-[#E9EEF7]/92">
+                        امیدوارم همیشه سالم، شاد و پرانرژی باشی و ۱۲۰ سال دیگه هم در کنارمون زندگی کنی.
                       </p>
 
                       <div className="pt-4">
-                        <p className="font-semibold text-[#E9EEF7]">
-                          دوستت دارم بابا.
-                        </p>
-                        <p className="mt-2 text-lg font-bold text-[#F3DFA8] sm:text-xl">
-                          روزت مبارک ❤️
+                        <p className="text-lg font-bold text-[#F3DFA8] sm:text-xl">
+                          دوستت دارم بابا؛ ممنون که همیشه کنارمی. ❤️
                         </p>
                       </div>
                     </div>
@@ -204,7 +209,7 @@ export function SectionEnvelope({
                 onClick={onContinue}
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-[#E9EEF7]/20 bg-[#142747]/55 px-6 py-3 text-sm font-medium text-[#E9EEF7] transition-colors hover:border-[#42C7D9]/55 hover:text-[#42C7D9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#42C7D9] whitespace-nowrap shrink-0 cursor-pointer"
               >
-                ادامه تا جشن پایانی
+                رفتن به بخش پایانی
               </button>
             )}
           </div>

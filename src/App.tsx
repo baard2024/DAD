@@ -10,29 +10,29 @@ import { AudioPlayer } from './components/AudioPlayer';
 import { Header } from './components/Header';
 import { SectionEnvelope } from './components/SectionEnvelope';
 
-const HERO_IMAGE_URL = '/src/assets/images/hero_father_child_warm_1797969857032.jpg';
-const HORIZON_IMAGE_URL = '/src/assets/images/horizon_father_child_1797969841817.jpg';
+const HERO_IMAGE_URL = '/src/assets/images/hero_father_son_1798014101671.jpg';
+const HORIZON_IMAGE_URL = '/src/assets/images/horizon_father_son_1798014102495.jpg';
 
 const SPECIAL_MESSAGE_TEXT =
-  'چون همیشه کنارم بودی، چون از من حمایت کردی، چون با تلاش‌هایت به من یاد دادی که هیچ‌وقت تسلیم نشوم. شاید همیشه نتوانسته باشم به زبان بیاورم، اما می‌خواهم بدانی که چقدر برایم ارزشمندی.';
+  'بابای عزیزم، شاید همیشه با حرف زدن نتونم تمام قدردانی‌ام رو نشون بدم؛ اما می‌خوام بدونی که تمام زحمت‌هایی که برام کشیدی و همه محبت‌هات رو می‌بینم و واقعاً ازت ممنونم.';
 
 const HERO_PILLARS = [
   {
     index: '۰۱',
-    title: 'تکیه‌گاه من',
-    description: 'برای تمام لحظاتی که کنارم بودی.',
+    title: 'کیس کامپیوتر',
+    description: 'ممنون بابت کیس کامپیوتر که با حمایتت تونستم ازش استفاده کنم.',
     icon: Shield,
   },
   {
     index: '۰۲',
-    title: 'آموزگار من',
-    description: 'برای تمام چیزهایی که از تو یاد گرفتم.',
+    title: 'اینترنت ۶۵۰ گیگابایتی',
+    description: 'ممنون بابت اینترنت ۶۵۰ گیگابایتی که برام فراهم کردی.',
     icon: Compass,
   },
   {
     index: '۰۳',
-    title: 'افتخار من',
-    description: 'برای اینکه پدر من هستی.',
+    title: 'اشتراک Google AI Pro',
+    description: 'ممنون بابت اشتراک Google AI Pro که با پشتیبانیت در اختیارم قرار گرفت.',
     icon: Star,
   },
 ];
@@ -209,25 +209,25 @@ export default function App() {
             {/* Hero Copy Column (Right in RTL) */}
             <div className="text-center lg:col-span-6 lg:text-right">
               <p className="animate-hero-in mb-4 text-sm font-medium text-[#D6AF62] sm:text-base">
-                روز پدر مبارک
+                روز پدر و روز مرد مبارک
               </p>
 
               <h1
                 id="hero-heading"
                 className="animate-hero-in-delay-1 text-balance text-4xl font-extrabold leading-[1.3] tracking-tight text-[#E9EEF7] sm:text-5xl lg:text-[3.5rem]"
               >
-                برای قهرمان زندگی من...
+                پدر عزیزم
               </h1>
 
               <p className="animate-hero-in-delay-2 mt-4 text-3xl font-bold leading-tight gold-text-gradient sm:text-4xl lg:text-5xl">
-                <span>بابا</span>{' '}
+                <span>ممنون که همیشه کنارمی</span>{' '}
                 <span className="text-[#E9EEF7]" aria-label="قلب">
                   ❤️
                 </span>
               </p>
 
               <p className="animate-hero-in-delay-2 mx-auto mt-6 max-w-xl text-base leading-[1.9] text-[#E9EEF7]/80 sm:text-lg lg:mx-0">
-                بعضی قهرمان‌ها شنل ندارند؛ فقط نامشان پدر است.
+                این صفحه رو ساده و از ته دل آماده کردم تا بابت همه‌چیز ازت تشکر کنم.
               </p>
 
               <div className="animate-hero-in-delay-3 mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
@@ -236,7 +236,7 @@ export default function App() {
                   onClick={handleStartSurprise}
                   className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-full bg-gradient-to-l from-[#E4C278] to-[#C49946] px-8 py-3.5 text-sm font-bold text-[#0A1428] shadow-[0_14px_40px_rgba(214,175,98,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_18px_46px_rgba(214,175,98,0.44)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D6AF62] whitespace-nowrap shrink-0 cursor-pointer sm:text-base"
                 >
-                  <span>شروع سورپرایز من برای بابا</span>
+                  <span>دیدن پیام من</span>
                   <ArrowDown className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>
@@ -255,13 +255,13 @@ export default function App() {
                     <div className="flex aspect-[4/3] w-full flex-col items-center justify-center bg-gradient-to-br from-[#142747] via-[#0A1428] to-[#081224] p-8 text-center">
                       <Shield className="mb-4 h-12 w-12 text-[#D6AF62]/80" aria-hidden="true" />
                       <p className="text-lg font-semibold text-[#E9EEF7]">
-                        بابا، قهرمان همیشگی من
+                        ممنون بابت همه زحمت‌ها و محبت‌هات بابا
                       </p>
                     </div>
                   ) : (
                     <img
                       src={HERO_IMAGE_URL}
-                      alt="تصویر هنری پدر و فرزند در کنار هم با نورپردازی طلایی و فیروزه‌ای"
+                      alt="تصویر هنری پدر و پسر در کنار هم با نورپردازی طلایی و فیروزه‌ای"
                       referrerPolicy="no-referrer"
                       onError={() => setHeroImgFailed(true)}
                       className="aspect-[4/3] w-full object-cover object-center"
@@ -293,13 +293,13 @@ export default function App() {
             <div
               className={`reveal-section ${messageInView ? 'is-visible' : ''} text-center`}
             >
-              <p className="mb-3 text-sm font-medium text-[#42C7D9]">فصل دوم</p>
+              <p className="mb-3 text-sm font-medium text-[#42C7D9]">بخش دوم</p>
 
               <h2
                 id="message-heading"
                 className="text-balance text-3xl font-bold leading-snug tracking-tight text-[#E9EEF7] sm:text-4xl lg:text-[2.6rem]"
               >
-                بابا، می‌دونی چرا قهرمان منی؟
+                یه تشکر ساده و واقعی
               </h2>
 
               <div className="mx-auto mt-10 rounded-3xl glass-surface-gold px-6 py-10 text-right shadow-[0_28px_80px_rgba(0,0,0,0.42)] sm:px-12 sm:py-14">
@@ -349,7 +349,7 @@ export default function App() {
                     onClick={() => scrollToSection('first-hero')}
                     className="inline-flex items-center gap-2 text-sm font-medium text-[#D6AF62] transition-colors hover:text-[#F3DFA8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D6AF62] whitespace-nowrap shrink-0 cursor-pointer"
                   >
-                    <span>فصل بعدی</span>
+                    <span>بخش بعدی</span>
                     <ArrowDown className="h-4 w-4" aria-hidden="true" />
                   </button>
                 </div>
@@ -374,12 +374,12 @@ export default function App() {
             <div
               className={`reveal-section ${pillarsInView ? 'is-visible' : ''} mx-auto mb-12 max-w-2xl text-center`}
             >
-              <p className="mb-3 text-sm font-medium text-[#D6AF62]">فصل سوم</p>
+              <p className="mb-3 text-sm font-medium text-[#D6AF62]">بخش سوم</p>
               <h2
                 id="first-hero-heading"
                 className="text-balance text-3xl font-bold tracking-tight text-[#E9EEF7] sm:text-4xl lg:text-[2.6rem]"
               >
-                اولین قهرمان زندگی من
+                ممنونم بابت همه‌چیز
               </h2>
             </div>
 
@@ -391,13 +391,13 @@ export default function App() {
                 <div className="flex aspect-[16/9] w-full flex-col items-center justify-center bg-gradient-to-tr from-[#0A1428] via-[#142747] to-[#0E2438] p-8 text-center">
                   <Compass className="mb-4 h-12 w-12 text-[#42C7D9]/80" aria-hidden="true" />
                   <p className="text-xl font-semibold text-[#E9EEF7]">
-                    همراه همیشگی در مسیر زندگی
+                    همیشه از حمایتت ممنونم بابا
                   </p>
                 </div>
               ) : (
                 <img
                   src={HORIZON_IMAGE_URL}
-                  alt="پدر و فرزند دست در دست هم در حال قدم زدن به سوی افقی درخشان"
+                  alt="پدر و پسر دست در دست هم در حال قدم زدن به سوی افقی درخشان"
                   referrerPolicy="no-referrer"
                   onError={() => setHorizonImgFailed(true)}
                   className="aspect-[16/9] w-full max-h-[580px] object-cover object-[50%_52%]"
@@ -477,18 +477,18 @@ export default function App() {
             } relative z-10 mx-auto max-w-[820px] px-4 text-center sm:px-6 lg:px-8`}
           >
             <p className="mb-4 text-sm font-medium text-[#D6AF62]">
-              پایان آغازِ قدردانی
+              با تمام محبت
             </p>
 
             <h2
               id="celebration-heading"
               className="text-balance text-3xl font-extrabold leading-[1.35] tracking-tight gold-text-gradient sm:text-5xl lg:text-[3.4rem]"
             >
-              روزت مبارک بهترین بابای دنیا
+              همیشه سالم، شاد و پرانرژی باشی
             </h2>
 
             <p className="mx-auto mt-6 max-w-xl text-lg leading-[1.9] text-[#E9EEF7]/86 sm:text-xl">
-              بهترین هدیه زندگی من، داشتن توست.
+              امیدوارم ۱۲۰ سال دیگه هم در کنارمون زندگی کنی. دوستت دارم بابا ❤️
             </p>
 
             <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -498,7 +498,7 @@ export default function App() {
                 className="inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-full bg-gradient-to-l from-[#E4C278] to-[#C49946] px-8 py-3 text-sm font-bold text-[#0A1428] shadow-[0_14px_38px_rgba(214,175,98,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_18px_46px_rgba(214,175,98,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D6AF62] whitespace-nowrap shrink-0 cursor-pointer sm:text-base"
               >
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
-                <span>مرور دوباره تجربه</span>
+                <span>مرور دوباره</span>
               </button>
 
               {!prefersReducedMotion && (
@@ -518,7 +518,7 @@ export default function App() {
 
       <footer className="border-t border-[#E9EEF7]/8 bg-[#081020]/90 pt-8 pb-20 sm:py-8">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-3 px-4 text-center text-xs text-[#E9EEF7]/55 sm:flex-row sm:px-6 lg:px-8">
-          <p>ساخته‌شده با تمام عشق و قدردانی برای بابا</p>
+          <p>ساخته‌شده با محبت و قدردانی برای پدر عزیزم</p>
           <p className="text-[#E9EEF7]/45">روز پدر مبارک</p>
         </div>
       </footer>

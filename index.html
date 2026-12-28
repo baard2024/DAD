@@ -3,27 +3,2255 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>برای قهرمان زندگی من | روز پدر مبارک</title>
+    <title>برای پدر عزیزم | روز پدر مبارک</title>
     <meta
       name="description"
-      content="یک تجربه دیجیتال مدرن، احساسی و ویژه روز پدر؛ تقدیم به اولین قهرمان زندگی من، بابا."
+      content="یه پیام صمیمی و ساده برای تشکر از پدر عزیزم به مناسبت روز پدر و روز مرد."
     />
-    <meta property="og:title" content="برای قهرمان زندگی من | روز پدر مبارک" />
+    <meta property="og:title" content="برای پدر عزیزم | روز پدر مبارک" />
     <meta
       property="og:description"
-      content="یک تجربه دیجیتال مدرن، احساسی و ویژه روز پدر؛ تقدیم به اولین قهرمان زندگی من، بابا."
+      content="یه پیام صمیمی و ساده برای تشکر از پدر عزیزم به مناسبت روز پدر و روز مرد."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg-midnight: #0A1428;
+        --bg-deep-navy: #142747;
+        --accent-gold: #D6AF62;
+        --accent-gold-light: #F3DFA8;
+        --text-silver: #E9EEF7;
+        --accent-cyan: #42C7D9;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: "Vazirmatn", "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
+        background-color: var(--bg-midnight);
+        color: var(--text-silver);
+        overflow-x: clip;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: var(--bg-midnight);
+        color: var(--text-silver);
+        font-family: "Vazirmatn", "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
+        line-height: 1.8;
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      ::selection {
+        background: rgba(214, 175, 98, 0.3);
+        color: var(--text-silver);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      svg {
+        display: block;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: 1rem;
+      }
+
+      .container-narrow {
+        width: 100%;
+        max-width: 900px;
+        margin-inline: auto;
+        padding-inline: 1rem;
+      }
+
+      .container-letter {
+        width: 100%;
+        max-width: 960px;
+        margin-inline: auto;
+        padding-inline: 1rem;
+      }
+
+      .container-celebration {
+        width: 100%;
+        max-width: 820px;
+        margin-inline: auto;
+        padding-inline: 1rem;
+      }
+
+      .gold-text-gradient {
+        background: linear-gradient(125deg, #F3DFA8 0%, #D6AF62 48%, #B88B3B 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .glass-surface {
+        background: linear-gradient(160deg, rgba(20, 39, 71, 0.72) 0%, rgba(10, 20, 40, 0.56) 100%);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(233, 238, 247, 0.12);
+      }
+
+      .glass-surface-gold {
+        background: linear-gradient(160deg, rgba(20, 39, 71, 0.76) 0%, rgba(10, 20, 40, 0.64) 100%);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(214, 175, 98, 0.28);
+      }
+
+      /* Focus visibility */
+      :focus-visible {
+        outline: 2px solid var(--accent-gold);
+        outline-offset: 2px;
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        border-bottom: 1px solid rgba(233, 238, 247, 0.1);
+        background: rgba(10, 20, 40, 0.82);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        height: 3.5rem;
+      }
+
+      .brand {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        color: var(--text-silver);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color 200ms ease;
+      }
+
+      .brand:hover {
+        color: var(--accent-gold);
+      }
+
+      .main-nav {
+        display: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .nav-link {
+        position: relative;
+        padding-block: 0.25rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: rgba(233, 238, 247, 0.75);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color 200ms ease;
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        height: 1px;
+        width: 0;
+        background: var(--accent-gold);
+        transition: width 200ms ease;
+      }
+
+      .nav-link:hover {
+        color: var(--text-silver);
+      }
+
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      .header-cta {
+        border-radius: 9999px;
+        border: 1px solid rgba(214, 175, 98, 0.55);
+        background: rgba(214, 175, 98, 0.12);
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--accent-gold-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+      }
+
+      .header-cta:hover {
+        border-color: var(--accent-gold);
+        background: var(--accent-gold);
+        color: var(--bg-midnight);
+      }
+
+      /* Buttons */
+      .btn-primary {
+        display: inline-flex;
+        min-height: 50px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        border: 0;
+        border-radius: 9999px;
+        background: linear-gradient(to left, #E4C278, #C49946);
+        padding: 0.85rem 2rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--bg-midnight);
+        box-shadow: 0 14px 38px rgba(214, 175, 98, 0.3);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: transform 200ms ease, box-shadow 200ms ease;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 46px rgba(214, 175, 98, 0.44);
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        min-height: 50px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: 9999px;
+        border: 1px solid rgba(214, 175, 98, 0.45);
+        background: rgba(20, 39, 71, 0.55);
+        padding: 0.75rem 1.5rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--accent-gold-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease;
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--accent-gold);
+        background: rgba(20, 39, 71, 0.85);
+      }
+
+      .btn-cyan {
+        border-color: rgba(233, 238, 247, 0.2);
+        color: var(--text-silver);
+      }
+
+      .btn-cyan:hover {
+        border-color: rgba(66, 199, 217, 0.55);
+        color: var(--accent-cyan);
+        background: rgba(20, 39, 71, 0.7);
+      }
+
+      .btn-small {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        border-radius: 9999px;
+        border: 1px solid rgba(233, 238, 247, 0.2);
+        background: transparent;
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: rgba(233, 238, 247, 0.85);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: border-color 200ms ease, color 200ms ease;
+      }
+
+      .btn-small:hover {
+        border-color: rgba(214, 175, 98, 0.6);
+        color: var(--accent-gold-light);
+      }
+
+      .btn-text-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        border: 0;
+        background: transparent;
+        padding: 0.25rem 0;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--accent-gold);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: color 200ms ease;
+      }
+
+      .btn-text-link:hover {
+        color: var(--accent-gold-light);
+      }
+
+      /* Particle Canvas */
+      .particles-layer {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+      }
+
+      .particles-canvas {
+        pointer-events: none;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      /* Section 01 — Hero */
+      .section-hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: calc(100svh - 4rem);
+        padding-block: 3.5rem;
+        overflow-x: clip;
+      }
+
+      .hero-glow {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(ellipse at 72% 32%, rgba(66, 199, 217, 0.16), transparent 52%),
+          radial-gradient(ellipse at 24% 70%, rgba(214, 175, 98, 0.14), transparent 48%);
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 10;
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 3rem;
+      }
+
+      .hero-copy {
+        text-align: center;
+      }
+
+      .kicker {
+        margin: 0 0 1rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--accent-gold);
+      }
+
+      .kicker-cyan {
+        color: var(--accent-cyan);
+      }
+
+      .hero-title {
+        margin: 0;
+        text-wrap: balance;
+        font-size: 2.25rem;
+        font-weight: 800;
+        line-height: 1.3;
+        letter-spacing: -0.02em;
+        color: var(--text-silver);
+      }
+
+      .hero-subtitle {
+        margin: 1rem 0 0;
+        font-size: 1.875rem;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+
+      .hero-heart {
+        color: var(--text-silver);
+        -webkit-text-fill-color: initial;
+      }
+
+      .hero-desc {
+        margin: 1.5rem auto 0;
+        max-width: 36rem;
+        font-size: 1rem;
+        line-height: 1.9;
+        color: rgba(233, 238, 247, 0.8);
+      }
+
+      .hero-actions {
+        margin-top: 2.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .hero-media-wrap {
+        position: relative;
+        margin-inline: auto;
+        width: 100%;
+        max-width: 600px;
+      }
+
+      .hero-media-halo {
+        pointer-events: none;
+        position: absolute;
+        inset: -1rem;
+        border-radius: 1.5rem;
+        background:
+          radial-gradient(circle at 60% 40%, rgba(66, 199, 217, 0.22), transparent 60%),
+          radial-gradient(circle at 30% 75%, rgba(214, 175, 98, 0.2), transparent 58%);
+        filter: blur(28px);
+      }
+
+      .media-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1.5rem;
+        border: 1px solid rgba(233, 238, 247, 0.12);
+        background: #071022;
+        box-shadow: 0 32px 90px rgba(0, 0, 0, 0.62);
+      }
+
+      .hero-img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .horizon-img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        max-height: 580px;
+        object-fit: cover;
+        object-position: 50% 52%;
+      }
+
+      .media-scrim-hero {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(10, 20, 40, 0.55), transparent 50%, rgba(10, 20, 40, 0.15));
+      }
+
+      .media-scrim-horizon {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(10, 20, 40, 0.78), rgba(10, 20, 40, 0.18) 50%, transparent);
+      }
+
+      .img-fallback {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        text-align: center;
+        background: linear-gradient(135deg, #142747 0%, #0A1428 55%, #081224 100%);
+      }
+
+      .img-fallback.is-visible {
+        display: flex;
+      }
+
+      .img-fallback-hero {
+        aspect-ratio: 4 / 3;
+      }
+
+      .img-fallback-horizon {
+        aspect-ratio: 16 / 9;
+        background: linear-gradient(45deg, #0A1428 0%, #142747 50%, #0E2438 100%);
+      }
+
+      /* Standard Sections */
+      .section-band {
+        position: relative;
+        overflow-x: clip;
+        border-top: 1px solid rgba(233, 238, 247, 0.08);
+        padding-block: 6rem;
+      }
+
+      .section-glow-message {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at 50% 50%, rgba(66, 199, 217, 0.09), transparent 58%);
+      }
+
+      .section-glow-pillars {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at 50% 20%, rgba(214, 175, 98, 0.1), transparent 54%);
+      }
+
+      .section-glow-letter {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 40%, rgba(214, 175, 98, 0.11), transparent 58%);
+      }
+
+      .section-heading {
+        margin: 0;
+        text-wrap: balance;
+        font-size: 1.875rem;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: -0.015em;
+        color: var(--text-silver);
+      }
+
+      .section-header-center {
+        margin: 0 auto 3rem;
+        max-width: 42rem;
+        text-align: center;
+      }
+
+      .section-lead {
+        margin: 1rem 0 0;
+        font-size: 1rem;
+        line-height: 1.75;
+        color: rgba(233, 238, 247, 0.72);
+      }
+
+      /* Section 02 — Special Message */
+      .message-card {
+        margin: 2.5rem auto 0;
+        border-radius: 1.5rem;
+        padding: 2.5rem 1.5rem;
+        text-align: right;
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.42);
+      }
+
+      .gold-rule {
+        width: 4rem;
+        height: 1px;
+        margin-bottom: 1.75rem;
+        background: linear-gradient(to left, #D6AF62, transparent);
+      }
+
+      .typewriter-text {
+        margin: 0;
+        min-height: 8.5rem;
+        font-size: 1.125rem;
+        font-weight: 400;
+        line-height: 2.1;
+        color: var(--text-silver);
+      }
+
+      .caret {
+        display: inline-block;
+        width: 2px;
+        height: 1.15em;
+        margin-right: 0.25rem;
+        vertical-align: middle;
+        background: var(--accent-gold);
+      }
+
+      .message-footer {
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid rgba(233, 238, 247, 0.1);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      /* Section 03 — Appreciation Cards */
+      .horizon-wrap {
+        margin-bottom: 2.5rem;
+      }
+
+      .pillars-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .pillar-card {
+        border-radius: 1rem;
+        padding: 2rem;
+        transition: transform 300ms ease, border-color 300ms ease, opacity 750ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .pillar-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(214, 175, 98, 0.4);
+      }
+
+      .pillar-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+      }
+
+      .pillar-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(214, 175, 98, 0.3);
+        background: rgba(214, 175, 98, 0.1);
+        color: var(--accent-gold);
+        transition: background-color 250ms ease;
+      }
+
+      .pillar-card:hover .pillar-icon {
+        background: rgba(214, 175, 98, 0.18);
+      }
+
+      .pillar-index {
+        font-size: 0.875rem;
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        color: rgba(233, 238, 247, 0.45);
+      }
+
+      .pillar-title {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--text-silver);
+      }
+
+      .pillar-desc {
+        margin: 0.75rem 0 0;
+        font-size: 1rem;
+        line-height: 1.85;
+        color: rgba(233, 238, 247, 0.75);
+      }
+
+      /* Section 04 — Interactive 3D Envelope */
+      .envelope-outer {
+        margin-inline: auto;
+        display: flex;
+        max-width: 600px;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .envelope-stage {
+        position: relative;
+        width: 100%;
+        perspective: 1400px;
+        padding-top: 1rem;
+        transition: padding-top 700ms ease-out;
+      }
+
+      .envelope-stage.is-open {
+        padding-top: 1.5rem;
+      }
+
+      .envelope-body {
+        position: relative;
+        width: 100%;
+        transform-style: preserve-3d;
+      }
+
+      .envelope-shell {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        border-radius: 1rem;
+        border: 1px solid rgba(214, 175, 98, 0.3);
+        background: linear-gradient(135deg, #162C52 0%, #10203E 52%, #0A1428 100%);
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.52);
+        transition: border-color 700ms ease-out, box-shadow 700ms ease-out, background 700ms ease-out;
+      }
+
+      .envelope-open .envelope-shell {
+        aspect-ratio: auto;
+        border-color: rgba(214, 175, 98, 0.35);
+        background: #0F1E3A;
+        box-shadow: 0 32px 90px rgba(0, 0, 0, 0.55);
+      }
+
+      .envelope-inner-border {
+        pointer-events: none;
+        position: absolute;
+        inset: 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(214, 175, 98, 0.18);
+      }
+
+      .envelope-flap {
+        pointer-events: none;
+        position: absolute;
+        inset-inline: 0;
+        top: 0;
+        z-index: 20;
+        height: 58%;
+        opacity: 1;
+        transform-origin: top center;
+        backface-visibility: visible;
+        transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms ease;
+      }
+
+      .envelope-flap svg {
+        width: 100%;
+        height: 100%;
+        filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.45));
+      }
+
+      .envelope-open .envelope-flap {
+        transform: rotateX(176deg);
+        opacity: 0;
+        z-index: 5;
+      }
+
+      .envelope-folds {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        z-index: 10;
+        width: 100%;
+        height: 100%;
+        opacity: 1;
+        transition: opacity 500ms ease;
+      }
+
+      .envelope-open .envelope-folds {
+        opacity: 0;
+      }
+
+      .envelope-seal-btn {
+        position: absolute;
+        inset: 0;
+        z-index: 30;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        border: 0;
+        background: transparent;
+        padding: 1.5rem;
+        cursor: pointer;
+      }
+
+      .envelope-open .envelope-seal-btn {
+        display: none;
+      }
+
+      .wax-seal {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 4rem;
+        height: 4rem;
+        border-radius: 9999px;
+        border: 1px solid rgba(243, 223, 168, 0.7);
+        background: linear-gradient(135deg, #E2BE73 0%, #D6AF62 50%, #9B742E 100%);
+        color: var(--bg-midnight);
+        font-size: 1.35rem;
+        font-weight: 700;
+        box-shadow: 0 10px 30px rgba(214, 175, 98, 0.42);
+        transition: transform 300ms ease;
+      }
+
+      .envelope-seal-btn:hover .wax-seal {
+        transform: scale(1.06);
+      }
+
+      .seal-label {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: rgba(233, 238, 247, 0.88);
+        text-align: center;
+      }
+
+      .envelope-letter {
+        position: relative;
+        z-index: 20;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(2.5rem);
+        transition:
+          transform 950ms cubic-bezier(0.16, 1, 0.3, 1) 260ms,
+          opacity 500ms ease 220ms;
+      }
+
+      .envelope-open .envelope-letter {
+        max-height: 1600px;
+        padding: 2.5rem 1.5rem;
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .letter-inner {
+        margin-inline: auto;
+        max-width: 52ch;
+      }
+
+      .letter-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid rgba(214, 175, 98, 0.25);
+      }
+
+      .letter-meta-title {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--accent-gold);
+      }
+
+      .letter-meta-from {
+        font-size: 0.75rem;
+        color: rgba(233, 238, 247, 0.6);
+      }
+
+      .letter-body {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: right;
+        font-size: 1rem;
+        line-height: 2;
+        color: rgba(233, 238, 247, 0.92);
+      }
+
+      .letter-body p {
+        margin: 0;
+      }
+
+      .letter-greeting {
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: var(--accent-gold-light);
+      }
+
+      .letter-signoff {
+        padding-top: 1rem;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--accent-gold-light);
+      }
+
+      .envelope-actions {
+        margin-top: 2rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .envelope-continue {
+        display: none;
+      }
+
+      .envelope-continue.is-visible {
+        display: inline-flex;
+      }
+
+      /* Section 05 — Celebration */
+      .section-celebration {
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: 78svh;
+        overflow-x: clip;
+        border-top: 1px solid rgba(233, 238, 247, 0.08);
+        padding-block: 6rem;
+      }
+
+      .celebration-glow {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(ellipse at 50% 45%, rgba(214, 175, 98, 0.2), transparent 56%),
+          radial-gradient(ellipse at 50% 80%, rgba(66, 199, 217, 0.12), transparent 52%);
+      }
+
+      .celebration-content {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+      }
+
+      .celebration-title {
+        margin: 0;
+        text-wrap: balance;
+        font-size: 2rem;
+        font-weight: 800;
+        line-height: 1.35;
+        letter-spacing: -0.02em;
+      }
+
+      .celebration-desc {
+        margin: 1.5rem auto 0;
+        max-width: 36rem;
+        font-size: 1.125rem;
+        line-height: 1.9;
+        color: rgba(233, 238, 247, 0.86);
+      }
+
+      .celebration-actions {
+        margin-top: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      /* Footer */
+      .site-footer {
+        border-top: 1px solid rgba(233, 238, 247, 0.08);
+        background: rgba(8, 16, 32, 0.9);
+        padding: 2rem 0 5rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        text-align: center;
+        font-size: 0.75rem;
+        color: rgba(233, 238, 247, 0.55);
+      }
+
+      .footer-inner p {
+        margin: 0;
+      }
+
+      .footer-sub {
+        color: rgba(233, 238, 247, 0.45);
+      }
+
+      /* Floating Audio Control */
+      .audio-player {
+        position: fixed;
+        bottom: 1rem;
+        left: 1rem;
+        z-index: 40;
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+        border-radius: 9999px;
+        border: 1px solid rgba(233, 238, 247, 0.15);
+        background: rgba(10, 20, 40, 0.86);
+        padding: 0.375rem 0.5rem;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      }
+
+      .audio-play-btn {
+        display: inline-flex;
+        min-height: 36px;
+        align-items: center;
+        gap: 0.5rem;
+        border: 0;
+        border-radius: 9999px;
+        background: transparent;
+        padding: 0.375rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--text-silver);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 200ms ease;
+      }
+
+      .audio-play-btn:hover,
+      .audio-mute-btn:hover {
+        background: var(--bg-deep-navy);
+      }
+
+      .audio-divider {
+        width: 1px;
+        height: 1rem;
+        background: rgba(233, 238, 247, 0.15);
+      }
+
+      .audio-mute-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.25rem;
+        height: 2.25rem;
+        border: 0;
+        border-radius: 9999px;
+        background: transparent;
+        color: rgba(233, 238, 247, 0.85);
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 200ms ease, color 200ms ease;
+      }
+
+      /* Animations */
+      @keyframes heroFadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes gentleFloat {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      @keyframes caretBlink {
+        0%,
+        49% {
+          opacity: 1;
+        }
+        50%,
+        100% {
+          opacity: 0;
+        }
+      }
+
+      .animate-hero-in {
+        animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+
+      .animate-hero-in-delay-1 {
+        animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+      }
+
+      .animate-hero-in-delay-2 {
+        animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+      }
+
+      .animate-hero-in-delay-3 {
+        animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 360ms both;
+      }
+
+      .animate-gentle-float {
+        animation: gentleFloat 6s ease-in-out infinite;
+      }
+
+      .animate-caret {
+        animation: caretBlink 0.9s steps(1) infinite;
+      }
+
+      .reveal-section {
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 750ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 750ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .reveal-section.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsive Breakpoints */
+      @media (min-width: 640px) {
+        .container,
+        .container-narrow,
+        .container-letter,
+        .container-celebration {
+          padding-inline: 1.5rem;
+        }
+
+        .header-inner {
+          height: 4rem;
+        }
+
+        .brand {
+          font-size: 1.125rem;
+        }
+
+        .header-cta {
+          font-size: 0.875rem;
+        }
+
+        .section-hero {
+          padding-block: 5rem;
+        }
+
+        .section-band,
+        .section-celebration {
+          padding-block: 8rem;
+        }
+
+        .kicker {
+          font-size: 1rem;
+        }
+
+        .hero-title {
+          font-size: 3rem;
+        }
+
+        .hero-subtitle {
+          font-size: 2.25rem;
+        }
+
+        .hero-desc {
+          font-size: 1.125rem;
+        }
+
+        .hero-actions,
+        .celebration-actions {
+          flex-direction: row;
+        }
+
+        .section-heading {
+          font-size: 2.25rem;
+        }
+
+        .message-card {
+          padding: 3.5rem 3rem;
+        }
+
+        .typewriter-text {
+          min-height: 7.5rem;
+          font-size: 1.25rem;
+          line-height: 2.2;
+        }
+
+        .envelope-stage.is-open {
+          padding-top: 2.5rem;
+        }
+
+        .wax-seal {
+          width: 5rem;
+          height: 5rem;
+          font-size: 1.5rem;
+        }
+
+        .envelope-open .envelope-letter {
+          padding: 3rem;
+        }
+
+        .letter-body {
+          font-size: 1.125rem;
+          line-height: 2.1;
+        }
+
+        .celebration-title {
+          font-size: 3rem;
+        }
+
+        .celebration-desc {
+          font-size: 1.25rem;
+        }
+
+        .site-footer {
+          padding-block: 2rem;
+        }
+
+        .footer-inner {
+          flex-direction: row;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .main-nav {
+          display: flex;
+        }
+
+        .pillars-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .container,
+        .container-narrow,
+        .container-letter,
+        .container-celebration {
+          padding-inline: 2rem;
+        }
+
+        .section-hero {
+          padding-block: 6rem;
+        }
+
+        .hero-grid {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+          gap: 2.5rem;
+        }
+
+        .hero-copy {
+          grid-column: span 6;
+          text-align: right;
+        }
+
+        .hero-media-col {
+          grid-column: span 6;
+        }
+
+        .hero-title {
+          font-size: 3.5rem;
+        }
+
+        .hero-subtitle {
+          font-size: 3rem;
+        }
+
+        .hero-desc {
+          margin-inline: 0;
+        }
+
+        .hero-actions {
+          justify-content: flex-start;
+        }
+
+        .section-heading {
+          font-size: 2.6rem;
+        }
+
+        .typewriter-text {
+          font-size: 1.375rem;
+        }
+
+        .pillars-grid {
+          gap: 2rem;
+        }
+
+        .celebration-title {
+          font-size: 3.4rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+
+        .reveal-section {
+          opacity: 1;
+          transform: none;
+        }
+
+        .animate-hero-in,
+        .animate-hero-in-delay-1,
+        .animate-hero-in-delay-2,
+        .animate-hero-in-delay-3,
+        .animate-gentle-float,
+        .animate-caret {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
   </head>
-  <body class="bg-[#0A1428] text-[#E9EEF7] antialiased selection:bg-[#D6AF62]/30 selection:text-[#E9EEF7]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" data-scroll="hero" class="brand">برای بابا</a>
+
+        <nav aria-label="ناوبری اصلی" class="main-nav">
+          <a href="#hero" data-scroll="hero" class="nav-link">آغاز</a>
+          <a href="#message" data-scroll="message" class="nav-link">پیام من</a>
+          <a href="#first-hero" data-scroll="first-hero" class="nav-link">قدردانی‌ها</a>
+          <a href="#letter" data-scroll="letter" class="nav-link">نامه</a>
+          <a href="#celebration" data-scroll="celebration" class="nav-link">آرزو</a>
+        </nav>
+
+        <button type="button" data-scroll="letter" class="header-cta">
+          خواندن نامه
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 01 — HERO -->
+      <section id="hero" aria-labelledby="hero-heading" class="section-hero">
+        <div aria-hidden="true" class="hero-glow"></div>
+        <div class="particles-layer">
+          <canvas id="ambient-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker animate-hero-in">روز پدر و روز مرد مبارک</p>
+
+            <h1 id="hero-heading" class="hero-title animate-hero-in-delay-1">
+              پدر عزیزم
+            </h1>
+
+            <p class="hero-subtitle gold-text-gradient animate-hero-in-delay-2">
+              <span>ممنون که همیشه کنارمی</span>
+              <span class="hero-heart" aria-label="قلب">❤️</span>
+            </p>
+
+            <p class="hero-desc animate-hero-in-delay-2">
+              این صفحه رو ساده و از ته دل آماده کردم تا بابت همه‌چیز ازت تشکر کنم.
+            </p>
+
+            <div class="hero-actions animate-hero-in-delay-3">
+              <button type="button" id="start-btn" class="btn-primary">
+                <span>دیدن پیام من</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14"></path>
+                  <path d="m19 12-7 7-7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-media-col animate-hero-in-delay-2">
+            <div class="hero-media-wrap animate-gentle-float">
+              <div aria-hidden="true" class="hero-media-halo"></div>
+              <div class="media-card">
+                <img
+                  id="hero-img"
+                  src="./src/assets/images/hero_father_son_1798014101671.jpg"
+                  alt="تصویر هنری پدر و پسر در کنار هم با نورپردازی طلایی و فیروزه‌ای"
+                  class="hero-img"
+                />
+                <div id="hero-fallback" class="img-fallback img-fallback-hero">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D6AF62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1rem; opacity: 0.85;" aria-hidden="true">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                  </svg>
+                  <p style="margin: 0; font-size: 1.125rem; font-weight: 600; color: #E9EEF7;">
+                    ممنون بابت همه زحمت‌ها و محبت‌هات بابا
+                  </p>
+                </div>
+                <div aria-hidden="true" class="media-scrim-hero"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02 — MESSAGE -->
+      <section id="message" aria-labelledby="message-heading" class="section-band">
+        <div aria-hidden="true" class="section-glow-message"></div>
+
+        <div class="container-narrow" style="position: relative;">
+          <div id="message-reveal" class="reveal-section" style="text-align: center;">
+            <p class="kicker kicker-cyan">بخش دوم</p>
+            <h2 id="message-heading" class="section-heading">
+              یه تشکر ساده و واقعی
+            </h2>
+
+            <div class="message-card glass-surface-gold">
+              <div aria-hidden="true" class="gold-rule"></div>
+
+              <p class="typewriter-text">
+                <span id="typewriter-output"></span><span id="typewriter-caret" aria-hidden="true" class="caret animate-caret"></span>
+              </p>
+
+              <span class="sr-only">
+                بابای عزیزم، شاید همیشه با حرف زدن نتونم تمام قدردانی‌ام رو نشون بدم؛ اما می‌خوام بدونی که تمام زحمت‌هایی که برام کشیدی و همه محبت‌هات رو می‌بینم و واقعاً ازت ممنونم.
+              </span>
+
+              <div class="message-footer">
+                <div>
+                  <button type="button" id="typewriter-toggle-btn" class="btn-small">
+                    نمایش کامل متن
+                  </button>
+                </div>
+
+                <button type="button" data-scroll="first-hero" class="btn-text-link">
+                  <span>بخش بعدی</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 5v14"></path>
+                    <path d="m19 12-7 7-7-7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03 — GRATITUDE CARDS -->
+      <section id="first-hero" aria-labelledby="first-hero-heading" class="section-band">
+        <div aria-hidden="true" class="section-glow-pillars"></div>
+
+        <div class="container" style="position: relative;">
+          <div id="pillars-header-reveal" class="reveal-section section-header-center">
+            <p class="kicker">بخش سوم</p>
+            <h2 id="first-hero-heading" class="section-heading">
+              ممنونم بابت همه‌چیز
+            </h2>
+          </div>
+
+          <div id="horizon-reveal" class="reveal-section horizon-wrap media-card">
+            <img
+              id="horizon-img"
+              src="./src/assets/images/horizon_father_son_1798014102495.jpg"
+              alt="پدر و پسر دست در دست هم در حال قدم زدن به سوی افقی درخشان"
+              class="horizon-img"
+            />
+            <div id="horizon-fallback" class="img-fallback img-fallback-horizon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#42C7D9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1rem; opacity: 0.85;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+              <p style="margin: 0; font-size: 1.25rem; font-weight: 600; color: #E9EEF7;">
+                همیشه از حمایتت ممنونم بابا
+              </p>
+            </div>
+            <div aria-hidden="true" class="media-scrim-horizon"></div>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card glass-surface reveal-section" data-pillar-delay="0">
+              <div class="pillar-top">
+                <span class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                  </svg>
+                </span>
+                <span class="pillar-index">۰۱</span>
+              </div>
+              <h3 class="pillar-title">کیس کامپیوتر</h3>
+              <p class="pillar-desc">
+                ممنون بابت کیس کامپیوتر که با حمایتت تونستم ازش استفاده کنم.
+              </p>
+            </article>
+
+            <article class="pillar-card glass-surface reveal-section" data-pillar-delay="100">
+              <div class="pillar-top">
+                <span class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </span>
+                <span class="pillar-index">۰۲</span>
+              </div>
+              <h3 class="pillar-title">اینترنت ۶۵۰ گیگابایتی</h3>
+              <p class="pillar-desc">
+                ممنون بابت اینترنت ۶۵۰ گیگابایتی که برام فراهم کردی.
+              </p>
+            </article>
+
+            <article class="pillar-card glass-surface reveal-section" data-pillar-delay="200">
+              <div class="pillar-top">
+                <span class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </span>
+                <span class="pillar-index">۰۳</span>
+              </div>
+              <h3 class="pillar-title">اشتراک Google AI Pro</h3>
+              <p class="pillar-desc">
+                ممنون بابت اشتراک Google AI Pro که با پشتیبانیت در اختیارم قرار گرفت.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04 — LETTER -->
+      <section id="letter" aria-labelledby="letter-heading" class="section-band">
+        <div aria-hidden="true" class="section-glow-letter"></div>
+
+        <div class="container-letter" style="position: relative;">
+          <div class="section-header-center">
+            <p class="kicker">بخش چهارم</p>
+            <h2 id="letter-heading" class="section-heading">
+              نامه من برای تو
+            </h2>
+            <p class="section-lead">
+              پاکت رو باز کن تا پیام کامل من رو بخوانی.
+            </p>
+          </div>
+
+          <div class="envelope-outer">
+            <div id="envelope-stage" class="envelope-stage">
+              <div id="envelope-body" class="envelope-body">
+                <div class="envelope-shell">
+                  <div aria-hidden="true" class="envelope-inner-border"></div>
+
+                  <div aria-hidden="true" class="envelope-flap">
+                    <svg viewBox="0 0 600 220" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="flapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#1B3560"></stop>
+                          <stop offset="100%" stop-color="#0E1C36"></stop>
+                        </linearGradient>
+                      </defs>
+                      <polygon points="0,0 600,0 300,210" fill="url(#flapGrad)"></polygon>
+                      <polyline points="4,2 300,206 596,2" fill="none" stroke="#D6AF62" stroke-opacity="0.45" stroke-width="1.5"></polyline>
+                    </svg>
+                  </div>
+
+                  <svg aria-hidden="true" viewBox="0 0 600 375" preserveAspectRatio="none" class="envelope-folds">
+                    <polygon points="0,0 0,375 300,195" fill="rgba(13, 27, 52, 0.78)"></polygon>
+                    <polygon points="600,0 600,375 300,195" fill="rgba(11, 22, 44, 0.85)"></polygon>
+                    <polygon points="0,375 600,375 300,185" fill="rgba(20, 39, 71, 0.92)"></polygon>
+                    <polyline points="0,375 300,185 600,375" fill="none" stroke="#D6AF62" stroke-opacity="0.28" stroke-width="1.25"></polyline>
+                  </svg>
+
+                  <button type="button" id="envelope-seal-btn" class="envelope-seal-btn" aria-label="باز کردن پاکت نامه">
+                    <span class="wax-seal">پ</span>
+                    <span class="seal-label">تقدیم به پدر عزیزم</span>
+                  </button>
+
+                  <article id="envelope-letter" aria-hidden="true" class="envelope-letter">
+                    <div class="letter-inner">
+                      <div class="letter-meta">
+                        <span class="letter-meta-title">روز پدر مبارک</span>
+                        <span class="letter-meta-from">از طرف پسرت</span>
+                      </div>
+
+                      <div class="letter-body">
+                        <p class="letter-greeting">پدر عزیزم ❤️</p>
+
+                        <p>
+                          ممنونم بابت تمام زحمت‌هایی که برای من کشیدی و تمام محبت‌هایی که همیشه به من داشتی.
+                        </p>
+
+                        <p>
+                          ممنون بابت کیس، اینترنت ۶۵۰ گیگابایتی و همین‌طور اشتراک Google AI Pro که با حمایتت تونستم ازشون استفاده کنم.
+                        </p>
+
+                        <p>
+                          شاید نتونم با کلمات تمام قدردانی‌ام رو بیان کنم، اما واقعاً بابت همه‌چیز ازت ممنونم.
+                        </p>
+
+                        <p>
+                          امیدوارم همیشه سالم، شاد و پرانرژی باشی و ۱۲۰ سال دیگه هم در کنارمون زندگی کنی.
+                        </p>
+
+                        <p class="letter-signoff">
+                          دوستت دارم بابا؛ ممنون که همیشه کنارمی. ❤️
+                        </p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="envelope-actions">
+              <button type="button" id="envelope-toggle-btn" class="btn-primary" aria-expanded="false">
+                <svg id="envelope-icon-open" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z"></path>
+                  <path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"></path>
+                </svg>
+                <svg id="envelope-icon-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="display: none;" aria-hidden="true">
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                  <path d="M3 3v5h5"></path>
+                </svg>
+                <span id="envelope-btn-label">نامه‌ام را باز کن</span>
+              </button>
+
+              <button type="button" id="envelope-continue-btn" data-scroll="celebration" class="btn-secondary btn-cyan envelope-continue">
+                رفتن به بخش پایانی
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05 — FINAL WISH -->
+      <section id="celebration" aria-labelledby="celebration-heading" class="section-celebration">
+        <div aria-hidden="true" class="celebration-glow"></div>
+        <div class="particles-layer">
+          <canvas id="celebration-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="container-celebration">
+          <div id="celebration-reveal" class="reveal-section celebration-content">
+            <p class="kicker">با تمام محبت</p>
+
+            <h2 id="celebration-heading" class="celebration-title gold-text-gradient">
+              همیشه سالم، شاد و پرانرژی باشی
+            </h2>
+
+            <p class="celebration-desc">
+              امیدوارم ۱۲۰ سال دیگه هم در کنارمون زندگی کنی. دوستت دارم بابا ❤️
+            </p>
+
+            <div class="celebration-actions">
+              <button type="button" id="replay-btn" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                  <path d="M3 3v5h5"></path>
+                </svg>
+                <span>مرور دوباره</span>
+              </button>
+
+              <button type="button" id="burst-btn" class="btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6AF62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                <span>بارش نور طلایی</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>ساخته‌شده با محبت و قدردانی برای پدر عزیزم</p>
+        <p class="footer-sub">روز پدر مبارک</p>
+      </div>
+    </footer>
+
+    <!-- Optional Ambient Music Player (never autoplays before user interaction) -->
+    <div id="audio-player" class="audio-player" role="group" aria-label="کنترل موسیقی آرام‌بخش">
+      <button type="button" id="audio-play-btn" class="audio-play-btn" aria-pressed="false" aria-label="پخش موسیقی پس‌زمینه">
+        <svg id="audio-icon-play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D6AF62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="6 3 20 12 6 21 6 3"></polygon>
+        </svg>
+        <svg id="audio-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D6AF62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: none;" aria-hidden="true">
+          <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+          <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        </svg>
+        <span id="audio-label">موسیقی آرام</span>
+      </button>
+
+      <div class="audio-divider" aria-hidden="true"></div>
+
+      <button type="button" id="audio-mute-btn" class="audio-mute-btn" aria-pressed="false" aria-label="بی‌صدا کردن موسیقی">
+        <svg id="audio-icon-vol" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#42C7D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path>
+          <path d="M16 9a5 5 0 0 1 0 6"></path>
+          <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+        </svg>
+        <svg id="audio-icon-muted" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(233,238,247,0.65)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;" aria-hidden="true">
+          <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path>
+          <line x1="22" x2="16" y1="9" y2="15"></line>
+          <line x1="16" x2="22" y1="9" y2="15"></line>
+        </svg>
+      </button>
+    </div>
+
+    <script>
+      (function () {
+        var reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        var prefersReducedMotion = reducedMotionQuery.matches;
+
+        if (reducedMotionQuery.addEventListener) {
+          reducedMotionQuery.addEventListener("change", function (event) {
+            prefersReducedMotion = event.matches;
+            if (prefersReducedMotion) {
+              revealAllImmediately();
+              finishTypewriter();
+              if (burstBtn) burstBtn.style.display = "none";
+            }
+          });
+        }
+
+        function scrollToSection(id) {
+          var target = document.getElementById(id);
+          if (!target) return;
+          target.scrollIntoView({
+            behavior: prefersReducedMotion ? "auto" : "smooth",
+            block: "start"
+          });
+        }
+
+        document.querySelectorAll("[data-scroll]").forEach(function (el) {
+          el.addEventListener("click", function (event) {
+            event.preventDefault();
+            var targetId = el.getAttribute("data-scroll");
+            if (targetId) scrollToSection(targetId);
+          });
+        });
+
+        /* Image fallback handlers */
+        function bindImageFallback(imgId, fallbackId) {
+          var img = document.getElementById(imgId);
+          var fallback = document.getElementById(fallbackId);
+          if (!img || !fallback) return;
+          img.addEventListener("error", function () {
+            img.style.display = "none";
+            fallback.classList.add("is-visible");
+          });
+        }
+        bindImageFallback("hero-img", "hero-fallback");
+        bindImageFallback("horizon-img", "horizon-fallback");
+
+        /* Particle Canvas System */
+        function createParticleField(canvasId, mode) {
+          var canvas = document.getElementById(canvasId);
+          if (!canvas) return { burst: function () {} };
+          var ctx = canvas.getContext("2d");
+          if (!ctx) return { burst: function () {} };
+
+          var width = 0;
+          var height = 0;
+          var particles = [];
+          var colors = mode === "celebration"
+            ? ["#D6AF62", "#F3DFA8", "#E9C87B", "#42C7D9"]
+            : ["#D6AF62", "#F0D99E", "#42C7D9", "#E9EEF7"];
+
+          function resize() {
+            var parent = canvas.parentElement;
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            width = parent ? parent.clientWidth : window.innerWidth;
+            height = parent ? parent.clientHeight : window.innerHeight;
+            canvas.width = Math.max(1, Math.floor(width * dpr));
+            canvas.height = Math.max(1, Math.floor(height * dpr));
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          }
+
+          function makeAmbient(randomY) {
+            var isCyan = Math.random() < (mode === "celebration" ? 0.16 : 0.34);
+            var color = isCyan
+              ? "#42C7D9"
+              : colors[Math.floor(Math.random() * (colors.length - 1))];
+            var maxLife = 400 + Math.random() * 500;
+            return {
+              x: Math.random() * width,
+              y: randomY ? Math.random() * height : height + 10,
+              vx: (Math.random() - 0.5) * (mode === "celebration" ? 0.45 : 0.25),
+              vy: mode === "celebration" ? -(0.35 + Math.random() * 0.85) : -(0.12 + Math.random() * 0.32),
+              size: mode === "celebration" ? 1.3 + Math.random() * 2.8 : 0.9 + Math.random() * 2.1,
+              alpha: 0.2 + Math.random() * 0.55,
+              life: randomY ? Math.random() * maxLife : 0,
+              maxLife: maxLife,
+              color: color,
+              twinkleOffset: Math.random() * Math.PI * 2,
+              isBurst: false
+            };
+          }
+
+          function spawnInitial() {
+            var count = mode === "celebration"
+              ? Math.min(68, Math.max(28, Math.floor(width / 22)))
+              : Math.min(46, Math.max(20, Math.floor(width / 32)));
+            particles = [];
+            for (var i = 0; i < count; i++) {
+              particles.push(makeAmbient(true));
+            }
+          }
+
+          function drawStatic() {
+            ctx.clearRect(0, 0, width, height);
+            for (var i = 0; i < particles.length; i++) {
+              var p = particles[i];
+              ctx.save();
+              ctx.globalAlpha = p.alpha * 0.7;
+              ctx.fillStyle = p.color;
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.restore();
+            }
+          }
+
+          resize();
+          spawnInitial();
+
+          if (prefersReducedMotion) {
+            drawStatic();
+            window.addEventListener("resize", function () {
+              resize();
+              spawnInitial();
+              drawStatic();
+            });
+            return { burst: function () {} };
+          }
+
+          var tick = 0;
+          function render() {
+            tick += 0.018;
+            ctx.clearRect(0, 0, width, height);
+
+            var next = [];
+            for (var i = 0; i < particles.length; i++) {
+              var p = particles[i];
+              p.x += p.vx;
+              p.y += p.vy;
+              p.life += 1;
+
+              if (p.isBurst) {
+                p.vy += 0.028;
+                p.vx *= 0.992;
+              }
+
+              var twinkle = 0.65 + 0.35 * Math.sin(tick * 1.9 + p.twinkleOffset);
+              var fadeIn = Math.min(1, p.life / 35);
+              var fadeOut = p.isBurst
+                ? Math.max(0, 1 - p.life / p.maxLife)
+                : Math.min(1, Math.max(0, (p.maxLife - p.life) / 80));
+              var alpha = p.alpha * twinkle * fadeIn * fadeOut;
+
+              if (alpha > 0.01) {
+                ctx.save();
+                ctx.globalAlpha = alpha;
+                ctx.fillStyle = p.color;
+                ctx.shadowColor = p.color;
+                ctx.shadowBlur = p.isBurst ? 12 : 8;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+              }
+
+              if (p.isBurst) {
+                if (p.life < p.maxLife && p.y < height + 24) {
+                  next.push(p);
+                }
+              } else if (p.life >= p.maxLife || p.y < -18 || p.x < -18 || p.x > width + 18) {
+                next.push(makeAmbient(false));
+              } else {
+                next.push(p);
+              }
+            }
+
+            particles = next;
+            window.requestAnimationFrame(render);
+          }
+
+          window.requestAnimationFrame(render);
+          window.addEventListener("resize", function () {
+            resize();
+            spawnInitial();
+          });
+
+          return {
+            burst: function () {
+              if (prefersReducedMotion) return;
+              var cx = width * 0.5;
+              var cy = height * 0.42;
+              var burstColors = ["#D6AF62", "#F7E5B4", "#E9C87B", "#42C7D9"];
+              for (var i = 0; i < 44; i++) {
+                var angle = (Math.PI * 2 * i) / 44 + (Math.random() - 0.5) * 0.25;
+                var speed = 1.4 + Math.random() * 3.8;
+                particles.push({
+                  x: cx,
+                  y: cy,
+                  vx: Math.cos(angle) * speed,
+                  vy: Math.sin(angle) * speed - 1.2,
+                  size: 1.8 + Math.random() * 2.8,
+                  alpha: 0.9,
+                  life: 0,
+                  maxLife: 95 + Math.random() * 55,
+                  color: burstColors[i % burstColors.length],
+                  twinkleOffset: Math.random() * Math.PI * 2,
+                  isBurst: true
+                });
+              }
+            }
+          };
+        }
+
+        createParticleField("ambient-canvas", "ambient");
+        var celebrationField = createParticleField("celebration-canvas", "celebration");
+
+        /* Typewriter for Section 02 */
+        var messageText =
+          "بابای عزیزم، شاید همیشه با حرف زدن نتونم تمام قدردانی‌ام رو نشون بدم؛ اما می‌خوام بدونی که تمام زحمت‌هایی که برام کشیدی و همه محبت‌هات رو می‌بینم و واقعاً ازت ممنونم.";
+        var messageChars = Array.from(messageText);
+        var typewriterOutput = document.getElementById("typewriter-output");
+        var typewriterCaret = document.getElementById("typewriter-caret");
+        var typewriterToggleBtn = document.getElementById("typewriter-toggle-btn");
+        var typingTimer = null;
+        var typingDone = false;
+        var typingStarted = false;
+
+        function updateTypewriterButton() {
+          if (!typewriterToggleBtn) return;
+          if (prefersReducedMotion) {
+            typewriterToggleBtn.style.display = "none";
+            return;
+          }
+          typewriterToggleBtn.style.display = "inline-flex";
+          typewriterToggleBtn.textContent = typingDone ? "پخش دوباره پیام" : "نمایش کامل متن";
+        }
+
+        function finishTypewriter() {
+          if (typingTimer !== null) {
+            window.clearInterval(typingTimer);
+            typingTimer = null;
+          }
+          typingDone = true;
+          typingStarted = true;
+          if (typewriterOutput) typewriterOutput.textContent = messageText;
+          if (typewriterCaret) typewriterCaret.style.display = "none";
+          updateTypewriterButton();
+        }
+
+        function startTypewriter() {
+          if (prefersReducedMotion) {
+            finishTypewriter();
+            return;
+          }
+          if (typingTimer !== null) {
+            window.clearInterval(typingTimer);
+            typingTimer = null;
+          }
+          typingStarted = true;
+          typingDone = false;
+          var idx = 0;
+          if (typewriterOutput) typewriterOutput.textContent = "";
+          if (typewriterCaret) typewriterCaret.style.display = "inline-block";
+          updateTypewriterButton();
+
+          typingTimer = window.setInterval(function () {
+            idx += 1;
+            if (typewriterOutput) {
+              typewriterOutput.textContent = messageChars.slice(0, idx).join("");
+            }
+            if (idx >= messageChars.length) {
+              finishTypewriter();
+            }
+          }, 34);
+        }
+
+        if (typewriterToggleBtn) {
+          typewriterToggleBtn.addEventListener("click", function () {
+            if (typingDone) {
+              startTypewriter();
+            } else {
+              finishTypewriter();
+            }
+          });
+        }
+
+        /* Section Reveal Observer */
+        var messageReveal = document.getElementById("message-reveal");
+        var pillarsHeaderReveal = document.getElementById("pillars-header-reveal");
+        var horizonReveal = document.getElementById("horizon-reveal");
+        var pillarCards = document.querySelectorAll("[data-pillar-delay]");
+        var celebrationReveal = document.getElementById("celebration-reveal");
+        var celebrationBurstTriggered = false;
+
+        function revealPillars() {
+          if (pillarsHeaderReveal) pillarsHeaderReveal.classList.add("is-visible");
+          if (horizonReveal) horizonReveal.classList.add("is-visible");
+          pillarCards.forEach(function (card) {
+            var delay = card.getAttribute("data-pillar-delay") || "0";
+            card.style.transitionDelay = prefersReducedMotion ? "0ms" : delay + "ms";
+            card.classList.add("is-visible");
+          });
+        }
+
+        function revealAllImmediately() {
+          if (messageReveal) messageReveal.classList.add("is-visible");
+          revealPillars();
+          if (celebrationReveal) celebrationReveal.classList.add("is-visible");
+        }
+
+        if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+          revealAllImmediately();
+          finishTypewriter();
+        } else {
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              if (entry.target.id === "message") {
+                if (messageReveal) messageReveal.classList.add("is-visible");
+                if (!typingStarted) startTypewriter();
+              } else if (entry.target.id === "first-hero") {
+                revealPillars();
+              } else if (entry.target.id === "celebration") {
+                if (celebrationReveal) celebrationReveal.classList.add("is-visible");
+                if (!celebrationBurstTriggered) {
+                  celebrationBurstTriggered = true;
+                  celebrationField.burst();
+                }
+              }
+            });
+          }, { threshold: 0.2 });
+
+          var msgSection = document.getElementById("message");
+          var pillarsSection = document.getElementById("first-hero");
+          var celSection = document.getElementById("celebration");
+          if (msgSection) observer.observe(msgSection);
+          if (pillarsSection) observer.observe(pillarsSection);
+          if (celSection) observer.observe(celSection);
+        }
+
+        /* Hero Start Button */
+        var startBtn = document.getElementById("start-btn");
+        if (startBtn) {
+          startBtn.addEventListener("click", function () {
+            if (messageReveal) messageReveal.classList.add("is-visible");
+            startTypewriter();
+            scrollToSection("message");
+          });
+        }
+
+        /* Digital Envelope Interaction */
+        var isEnvelopeOpen = false;
+        var envelopeStage = document.getElementById("envelope-stage");
+        var envelopeBody = document.getElementById("envelope-body");
+        var envelopeLetter = document.getElementById("envelope-letter");
+        var envelopeSealBtn = document.getElementById("envelope-seal-btn");
+        var envelopeToggleBtn = document.getElementById("envelope-toggle-btn");
+        var envelopeBtnLabel = document.getElementById("envelope-btn-label");
+        var envelopeIconOpen = document.getElementById("envelope-icon-open");
+        var envelopeIconClose = document.getElementById("envelope-icon-close");
+        var envelopeContinueBtn = document.getElementById("envelope-continue-btn");
+
+        function setEnvelopeOpen(nextOpen) {
+          isEnvelopeOpen = nextOpen;
+          if (envelopeStage) envelopeStage.classList.toggle("is-open", isEnvelopeOpen);
+          if (envelopeBody) envelopeBody.classList.toggle("envelope-open", isEnvelopeOpen);
+          if (envelopeLetter) envelopeLetter.setAttribute("aria-hidden", isEnvelopeOpen ? "false" : "true");
+          if (envelopeToggleBtn) envelopeToggleBtn.setAttribute("aria-expanded", isEnvelopeOpen ? "true" : "false");
+          if (envelopeBtnLabel) envelopeBtnLabel.textContent = isEnvelopeOpen ? "بستن نامه" : "نامه‌ام را باز کن";
+          if (envelopeIconOpen) envelopeIconOpen.style.display = isEnvelopeOpen ? "none" : "block";
+          if (envelopeIconClose) envelopeIconClose.style.display = isEnvelopeOpen ? "block" : "none";
+          if (envelopeContinueBtn) envelopeContinueBtn.classList.toggle("is-visible", isEnvelopeOpen);
+        }
+
+        if (envelopeSealBtn) {
+          envelopeSealBtn.addEventListener("click", function () {
+            setEnvelopeOpen(true);
+          });
+        }
+        if (envelopeToggleBtn) {
+          envelopeToggleBtn.addEventListener("click", function () {
+            setEnvelopeOpen(!isEnvelopeOpen);
+          });
+        }
+
+        /* Celebration Buttons */
+        var burstBtn = document.getElementById("burst-btn");
+        if (burstBtn) {
+          if (prefersReducedMotion) burstBtn.style.display = "none";
+          burstBtn.addEventListener("click", function () {
+            celebrationField.burst();
+          });
+        }
+
+        var replayBtn = document.getElementById("replay-btn");
+        if (replayBtn) {
+          replayBtn.addEventListener("click", function () {
+            setEnvelopeOpen(false);
+            celebrationBurstTriggered = false;
+            window.scrollTo({
+              top: 0,
+              behavior: prefersReducedMotion ? "auto" : "smooth"
+            });
+            window.setTimeout(function () {
+              startTypewriter();
+            }, 550);
+          });
+        }
+
+        /* Optional Web Audio API Ambient Music Player */
+        var audioPlayer = document.getElementById("audio-player");
+        var audioPlayBtn = document.getElementById("audio-play-btn");
+        var audioMuteBtn = document.getElementById("audio-mute-btn");
+        var audioLabel = document.getElementById("audio-label");
+        var audioIconPlay = document.getElementById("audio-icon-play");
+        var audioIconPause = document.getElementById("audio-icon-pause");
+        var audioIconVol = document.getElementById("audio-icon-vol");
+        var audioIconMuted = document.getElementById("audio-icon-muted");
+
+        var AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx && audioPlayer) {
+          audioPlayer.style.display = "none";
+        } else if (audioPlayBtn && audioMuteBtn) {
+          var audioCtx = null;
+          var masterGain = null;
+          var scheduler = null;
+          var step = 0;
+          var isPlaying = false;
+          var isMuted = false;
+
+          var chords = [
+            [146.83, 220.0, 293.66, 369.99, 440.0],
+            [123.47, 185.0, 246.94, 329.63, 369.99],
+            [196.0, 246.94, 293.66, 369.99, 440.0],
+            [164.81, 220.0, 277.18, 329.63, 493.88]
+          ];
+
+          function playNote(freq, delay, duration, peak) {
+            if (!audioCtx || !masterGain) return;
+            var osc = audioCtx.createOscillator();
+            var harmonic = audioCtx.createOscillator();
+            var harmonicGain = audioCtx.createGain();
+            var filter = audioCtx.createBiquadFilter();
+            var gain = audioCtx.createGain();
+            var t = audioCtx.currentTime + delay;
+
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, t);
+
+            harmonic.type = "triangle";
+            harmonic.frequency.setValueAtTime(freq * 2, t);
+            harmonicGain.gain.setValueAtTime(0.1, t);
+
+            filter.type = "lowpass";
+            filter.frequency.setValueAtTime(1100, t);
+            filter.frequency.exponentialRampToValueAtTime(420, t + duration);
+
+            gain.gain.setValueAtTime(0.0001, t);
+            gain.gain.linearRampToValueAtTime(peak, t + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.0001, t + duration);
+
+            osc.connect(filter);
+            harmonic.connect(harmonicGain);
+            harmonicGain.connect(filter);
+            filter.connect(gain);
+            gain.connect(masterGain);
+
+            osc.start(t);
+            harmonic.start(t);
+            osc.stop(t + duration + 0.05);
+            harmonic.stop(t + duration + 0.05);
+          }
+
+          function playChord() {
+            var chord = chords[step % chords.length];
+            step += 1;
+            playNote(chord[0] * 0.5, 0, 4.4, 0.14);
+            chord.forEach(function (freq, idx) {
+              playNote(freq, idx * 0.48, 3.4, idx === chord.length - 1 ? 0.075 : 0.06);
+            });
+          }
+
+          function stopScheduler() {
+            if (scheduler !== null) {
+              window.clearInterval(scheduler);
+              scheduler = null;
+            }
+          }
+
+          audioPlayBtn.addEventListener("click", function () {
+            if (isPlaying) {
+              stopScheduler();
+              isPlaying = false;
+              if (masterGain && audioCtx) {
+                masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.12);
+              }
+              audioPlayBtn.setAttribute("aria-pressed", "false");
+              audioPlayBtn.setAttribute("aria-label", "پخش موسیقی پس‌زمینه");
+              if (audioLabel) audioLabel.textContent = "موسیقی آرام";
+              if (audioIconPlay) audioIconPlay.style.display = "block";
+              if (audioIconPause) audioIconPause.style.display = "none";
+              return;
+            }
+
+            try {
+              if (!audioCtx) {
+                audioCtx = new AudioCtx();
+                masterGain = audioCtx.createGain();
+                masterGain.gain.setValueAtTime(isMuted ? 0 : 0.32, audioCtx.currentTime);
+                masterGain.connect(audioCtx.destination);
+              }
+              var startAudio = function () {
+                if (!masterGain || !audioCtx) return;
+                masterGain.gain.setTargetAtTime(isMuted ? 0 : 0.32, audioCtx.currentTime, 0.18);
+                playChord();
+                stopScheduler();
+                scheduler = window.setInterval(playChord, 4200);
+                isPlaying = true;
+                audioPlayBtn.setAttribute("aria-pressed", "true");
+                audioPlayBtn.setAttribute("aria-label", "توقف موسیقی پس‌زمینه");
+                if (audioLabel) audioLabel.textContent = "توقف موسیقی";
+                if (audioIconPlay) audioIconPlay.style.display = "none";
+                if (audioIconPause) audioIconPause.style.display = "block";
+              };
+              if (audioCtx.state === "suspended") {
+                audioCtx.resume().then(startAudio).catch(function () {
+                  if (audioPlayer) audioPlayer.style.display = "none";
+                });
+              } else {
+                startAudio();
+              }
+            } catch (e) {
+              if (audioPlayer) audioPlayer.style.display = "none";
+            }
+          });
+
+          audioMuteBtn.addEventListener("click", function () {
+            isMuted = !isMuted;
+            if (masterGain && audioCtx && isPlaying) {
+              masterGain.gain.setTargetAtTime(isMuted ? 0 : 0.32, audioCtx.currentTime, 0.08);
+            }
+            audioMuteBtn.setAttribute("aria-pressed", isMuted ? "true" : "false");
+            audioMuteBtn.setAttribute("aria-label", isMuted ? "باز کردن صدا" : "بی‌صدا کردن موسیقی");
+            if (audioIconVol) audioIconVol.style.display = isMuted ? "none" : "block";
+            if (audioIconMuted) audioIconMuted.style.display = isMuted ? "block" : "none";
+          });
+        }
+      })();
+    </script>
   </body>
 </html>

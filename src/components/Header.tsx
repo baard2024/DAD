@@ -4,10 +4,10 @@ interface HeaderProps {
 
 const navLinks = [
   { id: 'hero', label: 'آغاز' },
-  { id: 'message', label: 'پیام ویژه' },
-  { id: 'first-hero', label: 'قهرمان من' },
+  { id: 'message', label: 'پیام من' },
+  { id: 'first-hero', label: 'قدردانی‌ها' },
   { id: 'letter', label: 'نامه' },
-  { id: 'celebration', label: 'جشن' },
+  { id: 'celebration', label: 'آرزو' },
 ];
 
 export function Header({ onNavigate }: HeaderProps) {
